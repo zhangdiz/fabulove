@@ -1,0 +1,11 @@
+launch.json
+
+node_modules/
+.idea/
+
+upload/
+docker/data/
+docker/upload/
+docker/.env
+upload/
+temp/
